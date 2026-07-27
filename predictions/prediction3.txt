@@ -1,0 +1,172 @@
+TECHNICAL DESIGNER
+Career Overview
+â—​Â  Having --> job_title
+8.5 years of --> YEARS_OF_EXPERIENCE
+IT experience --> SKILL
+Software developer --> SKILL
+Knowledge --> soft skills
+Designing --> SKILL
+Coding and Unit Testing --> SKILL
+Coding --> skills
+Spring --> PERSON_NAME
+Bootstrap --> TOOL
+JPA --> TOOL
+Struts --> skills
+Core Java --> company_name
+JSP --> TOOL
+XML --> TOOL
+Sun Certified Java Programmer 1.6
+â—​Â --> applications
+Solid experience --> soft skills
+Agile development
+â—​Â --> SKILL
+Thorough understanding --> soft skills
+Object Oriented Methodology and Design Patterns --> SKILL
+Proficiency --> skills
+developing --> RESPONSIBILITY
+web based applications using --> SKILL
+Java --> TOOL
+Knowledge --> soft skills
+working with WebServices.
+â—​Â --> SOFT_SKILL
+Exposure to Automation domain on Building Solution
+â—​Â --> responsibility
+Looking ahead for great career in a fair working environment with opportunities to grow. 
+Qualifications
+Designing --> responsibility
+Coding and Unit Testing --> SKILL
+Coding --> skills
+Spring --> PERSON_NAME
+Bootstrap --> TOOL
+JPA --> TOOL
+Struts --> skills
+Core Java --> company_name
+JSP --> TOOL
+EJB --> TOOL
+XML --> TOOL
+PLSQL --> TOOL
+Tools --> skills
+Eclipse --> SKILL
+Git --> company_name
+Rally
+Work --> Degree
+Company Name ï¼​ City , State --> SECTION_HEADER
+January 2010 to January 2011 --> DATE / DURATION
+Company Name --> company_name
+City --> Location
+Java 6.0, --> Degree
+Web Services --> SKILL
+Hibernate --> RESPONSIBILITY
+EJB --> TOOL
+XML --> TOOL
+25 Tools --> ACHIEVEMENT_METRIC
+Subversion --> SKILL
+MySQL Server Servers --> INSTITUTION / SCHOOL
+JBOSS Description: --> Institution
+FedEx office project --> SKILL
+printing --> SKILL
+shipping services --> SKILL
+logistics segment. --> SKILL
+printing --> SKILL
+different kind --> SKILL
+print done --> Skill
+enhancement features --> SKILL
+developing --> RESPONSIBILITY
+Struts code. --> SKILL
+2006 to January 2010 --> date
+Company Name --> COMPANY	2
+City --> Location
+Struts --> responsibility
+UML --> TOOL
+Subversion --> skills
+Rhapsody --> TOOL
+spanning initial system estimate and quotation, --> SKILL
+system engineering --> SKILL
+estimate --> SKILL
+engineer --> SKILL
+commission and service --> SKILL
+building --> RESPONSIBILITY
+applying --> RESPONSIBILITY
+object model --> SKILL
+overall complexity especially --> SKILL
+estimation --> SKILL
+engineering --> SKILL
+control applications --> SKILL
+providing --> RESPONSIBILITY
+estimation phase. --> SKILL
+provide --> RESPONSIBILITY
+optimized --> RESPONSIBILITY
+generate --> Responsibility
+bid specification. --> SKILL
+engineering phase --> SKILL
+configured --> RESPONSIBILITY
+customer specification --> SKILL
+standard solutions will require engineering labor. --> SKILL
+innovative technology, --> SKILL
+developing --> RESPONSIBILITY
+coding Unit --> SKILL
+Spring --> ACHIEVEMENT_METRIC
+Java 6.0, EJB, --> qualifications
+XML --> TOOL
+PLSQL Team Size --> Company
+Git --> JOB_TITLE
+Eclipse --> SKILL
+Oracle --> DEGREE
+Weblogic 10 Description --> INSTITUTION / SCHOOL
+SEI --> LAW_REGULATION
+NASDAQ: SEIC) --> qualifications
+leading --> RESPONSIBILITY
+global provider --> SKILL
+asset management --> SKILL
+investment processing --> SKILL
+SEI --> TOOL
+institutional investors --> SKILL
+enhancement features --> SKILL
+developing --> RESPONSIBILITY
+Struts code. --> SKILL
+Computer Science & Engg --> SKILL
+10+3) --> ACHIEVEMENT_METRIC
+Computer Science & Engineering --> SKILL
+Polytechnic,
+Bijapur. March-1999 - S.S.L.C (10th Std), with an aggregate of 79.52% from P.D.J High School, Bijapur.
+Personal Information
+I have interest in reading the latest technology news
+Languages
+English Hindi Kannada
+Skills --> Responsibility/Achievement
+asset management --> SKILL
+automation --> SKILL
+business systems --> SKILL
+C --> TOOL
+controller --> SKILL
+Client --> SKILL
+Designing --> skills
+Eclipse --> SKILL
+English --> applications
+XML --> TOOL
+Hindi --> TOOL
+Java --> TOOL
+JSP --> TOOL
+JBOSS --> TOOL
+logistics --> skills
+meetings --> responsibility
+Office --> achievements
+Oracle --> TOOL
+PLSQL --> TOOL
+Coding --> skills
+programming --> SKILL
+express --> SKILL
+Requirement --> SKILL
+Servers --> SKILL
+shipping --> SKILL
+specification --> SKILL
+SQL --> TOOL
+Struts --> SKILL
+supervisor --> SKILL
+UML --> TOOL
+wealth management --> SKILL
+Additional Information
+ --> SECTION_HEADER
+
+==================================================
+Estimated Total Experience: 19 Years 8 Months

@@ -1,0 +1,70 @@
+GRAPHIC DESIGNER
+Summary --> job_title
+Enthusiastic student majoring --> SOFT_SKILL
+Chemistry; great at performing many task in a timely matter and as efficient as possible. --> SKILL
+data analysis --> SKILL
+Microsoft Office --> SKILL
+3D Chemistry --> job_title
+synthesis, animation, database
+analysis. --> SKILL
+extraction --> SKILL
+Inventory management and sales/profit IR spectroscopy --> SKILL
+NMR analysis --> TOOL
+SQL --> TOOL
+Graphic designing --> skills
+Photoshop --> TOOLS
+Graphic Designer --> job_title
+August 2009 to March 2013 --> DATE / DURATION
+Company Name - City , State --> SECTION_HEADER
+publishing --> RESPONSIBILITY
+Point of Sale materials. --> SKILL
+August 2009 to August 2011 --> DATE / DURATION
+Company Name --> company_name
+systems --> RESPONSIBILITY
+computer networking --> SKILL
+fuel inventory management, and Payroll management. --> SKILL
+2006 to October 2014 --> date
+Company Name - City , State --> SECTION_HEADER
+scheduling/ payroll management. --> SKILL
+Eight year in --> Skill
+business management --> SKILL
+cost of good --> SKILL
+profit --> SKILL
+Sales operations --> SKILL
+2015 --> date
+City , State --> SECTION_HEADER
+Recipient of Edison International --> Date/Duration
+Member of the El Camino
+Chemistry Club. Â --> ACHIEVEMENT_METRIC
+Member of the --> Date/Duration
+MESA --> SKILL
+Mathematics --> SKILL
+Engineering --> SKILL
+Recipient of --> Date/Duration
+Edison International --> TOOLS
+Member of the El Camino Chemistry Club. Â --> ACHIEVEMENT_METRIC
+Member of the --> ACHIEVEMENT_METRIC
+Mathematics --> SKILL
+Engineering --> SKILL
+Recipient of --> Date/Duration
+2017 --> DATE / DURATION
+University Of California Los Angeles --> INSTITUTION / SCHOOL
+Photoshop --> TOOLS
+advertising --> skills
+business management --> SKILL
+Chemistry --> skills
+computer networking --> SKILL
+customer service --> SKILL
+database analysis --> SKILL
+designing --> skills
+Basic HTML, Illustrator, --> SKILL
+Inventory management --> SKILL
+Microsoft Office --> applications
+NMR --> TOOL
+Payroll --> TOOL
+POS --> skills
+profit --> SKILL
+coding --> SKILL
+SQL server
+
+ --> SKILL
